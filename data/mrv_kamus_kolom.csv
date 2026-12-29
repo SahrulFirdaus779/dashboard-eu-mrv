@@ -1,0 +1,114 @@
+﻿no,kolom_csv,nama_asli,tipe
+1,ship_imo_number,Ship | IMO Number,str
+2,ship_name,Ship | Name,object
+3,ship_ship_type,Ship | Ship type,object
+4,ship_reporting_period,Ship | Reporting Period,int64
+5,ship_technical_efficiency,Ship | Technical efficiency,object
+6,ship_port_of_registry,Ship | Port of Registry,object
+7,ship_home_port,Ship | Home Port,object
+8,ship_ice_class,Ship | Ice Class,object
+9,company_imo_number,Company | IMO Number,str
+10,company_name,Company | Name,object
+11,doc_doc_issue_date,DoC | DoC issue date,object
+12,doc_doc_expiry_date,DoC | DoC expiry date,object
+13,verifier_verifier_name,Verifier | Verifier Name,object
+14,verifier_verifier_address,Verifier | Verifier Address,object
+15,verifier_verifier_city,Verifier | Verifier City,object
+16,verifier_verifier_country,Verifier | Verifier Country,object
+17,verifier_verifier_accreditation_number,Verifier | Verifier Accreditation number,object
+18,verifier_verifier_nab,Verifier | Verifier NAB,object
+19,monitoring_methods_a,Monitoring methods | A,object
+20,monitoring_methods_b,Monitoring methods | B,object
+21,monitoring_methods_c,Monitoring methods | C,object
+22,monitoring_methods_d,Monitoring methods | D,float64
+23,monitoring_methods_d_2,Monitoring methods | D,float64
+24,annual_monitoring_results_total_fuel_consumption_m_tonnes,Annual monitoring results | Total fuel consumption [m tonnes],float64
+25,annual_monitoring_results_total_fuel_benefitting_from_a_derogation_in_,"Annual monitoring results | Total fuel benefitting from a derogation in accordance with Part C, point 1.2, of Annex II to Regulation (EU) 2015/757 (voluntary) [m tonnes]",float64
+26,annual_monitoring_results_fuel_consumptions_assigned_to_on_laden_m_ton,Annual monitoring results | Fuel consumptions assigned to On laden [m tonnes],float64
+27,annual_monitoring_results_fuel_consumptions_assigned_to_cargo_heating_,Annual monitoring results | Fuel consumptions assigned to Cargo heating [m tonnes],float64
+28,annual_monitoring_results_fuel_consumptions_assigned_to_dynamic_positi,Annual monitoring results | Fuel consumptions assigned to Dynamic positioning [m tonnes],float64
+29,annual_monitoring_results_total_co2_emissions_m_tonnes,Annual monitoring results | Total CO₂ emissions [m tonnes],float64
+30,annual_monitoring_results_co2_emissions_from_all_voyages_between_ports,Annual monitoring results | CO₂ emissions from all voyages between ports under a MS jurisdiction [m tonnes],float64
+31,annual_monitoring_results_co2_emissions_from_all_voyages_which_departe,Annual monitoring results | CO₂ emissions from all voyages which departed from ports under a MS jurisdiction [m tonnes],float64
+32,annual_monitoring_results_co2_emissions_from_all_voyages_to_ports_unde,Annual monitoring results | CO₂ emissions from all voyages to ports under a MS jurisdiction [m tonnes],float64
+33,annual_monitoring_results_co2_emissions_which_occurred_within_ports_un,Annual monitoring results | CO₂ emissions which occurred within ports under a MS jurisdiction at berth [m tonnes],float64
+34,annual_monitoring_results_co2_emissions_which_occurred_within_ports_un_2,Annual monitoring results | CO₂ emissions which occurred within ports under a MS jurisdiction [m tonnes],float64
+35,annual_monitoring_results_co2_emissions_assigned_to_on_laden_m_tonnes,Annual monitoring results | CO₂ emissions assigned to On laden [m tonnes],float64
+36,annual_monitoring_results_co2_emissions_assigned_to_passenger_transpor,Annual monitoring results | CO₂ emissions assigned to Passenger transport [m tonnes],float64
+37,annual_monitoring_results_co2_emissions_assigned_to_freight_transport_,Annual monitoring results | CO₂ emissions assigned to Freight transport [m tonnes],float64
+38,annual_monitoring_results_co2_emissions_to_be_reported_under_directive,Annual monitoring results | CO2 emissions to be reported under Directive 2003/87/EC [m tonnes],float64
+39,annual_monitoring_results_total_ch4_emissions_m_tonnes,Annual monitoring results | Total CH₄ emissions [m tonnes],float64
+40,annual_monitoring_results_ch4_emissions_from_all_voyages_between_ports,Annual monitoring results | CH₄ emissions from all voyages between ports under a MS jurisdiction [m tonnes],float64
+41,annual_monitoring_results_ch4_emissions_from_all_voyages_which_departe,Annual monitoring results | CH₄ emissions from all voyages which departed from ports under a MS jurisdiction [m tonnes],float64
+42,annual_monitoring_results_ch4_emissions_from_all_voyages_to_ports_unde,Annual monitoring results | CH₄ emissions from all voyages to ports under a MS jurisdiction [m tonnes],float64
+43,annual_monitoring_results_ch4_emissions_which_occurred_within_ports_un,Annual monitoring results | CH₄ emissions which occurred within ports under a MS jurisdiction at berth [m tonnes],float64
+44,annual_monitoring_results_ch4_emissions_which_occurred_within_ports_un_2,Annual monitoring results | CH₄ emissions which occurred within ports under a MS jurisdiction [m tonnes],float64
+45,annual_monitoring_results_ch4_emissions_assigned_to_on_laden_m_tonnes,Annual monitoring results | CH₄ emissions assigned to On laden [m tonnes],float64
+46,annual_monitoring_results_ch4_emissions_assigned_to_passenger_transpor,Annual monitoring results | CH₄ emissions assigned to Passenger transport [m tonnes],float64
+47,annual_monitoring_results_ch4_emissions_assigned_to_freight_transport_,Annual monitoring results | CH₄ emissions assigned to Freight transport [m tonnes],float64
+48,annual_monitoring_results_ch4_emissions_to_be_reported_under_directive,Annual monitoring results | CH₄ emissions to be reported under Directive 2003/87/EC [m tonnes],float64
+49,annual_monitoring_results_total_n2o_emissions_m_tonnes,Annual monitoring results | Total N₂O emissions [m tonnes],float64
+50,annual_monitoring_results_n2o_emissions_from_all_voyages_between_ports,Annual monitoring results | N₂O emissions from all voyages between ports under a MS jurisdiction [m tonnes],float64
+51,annual_monitoring_results_n2o_emissions_from_all_voyages_which_departe,Annual monitoring results | N₂O emissions from all voyages which departed from ports under a MS jurisdiction [m tonnes],float64
+52,annual_monitoring_results_n2o_emissions_from_all_voyages_to_ports_unde,Annual monitoring results | N₂O emissions from all voyages to ports under a MS jurisdiction [m tonnes],float64
+53,annual_monitoring_results_n2o_emissions_which_occurred_within_ports_un,Annual monitoring results | N₂O emissions which occurred within ports under a MS jurisdiction at berth [m tonnes],float64
+54,annual_monitoring_results_n2o_emissions_which_occurred_within_ports_un_2,Annual monitoring results | N₂O emissions which occurred within ports under a MS jurisdiction [m tonnes],float64
+55,annual_monitoring_results_n2o_emissions_assigned_to_on_laden_m_tonnes,Annual monitoring results | N₂O emissions assigned to On laden [m tonnes],float64
+56,annual_monitoring_results_n2o_emissions_assigned_to_passenger_transpor,Annual monitoring results | N₂O emissions assigned to Passenger transport [m tonnes],float64
+57,annual_monitoring_results_n2o_emissions_assigned_to_freight_transport_,Annual monitoring results | N₂O emissions assigned to Freight transport [m tonnes],float64
+58,annual_monitoring_results_n2o_emissions_to_be_reported_under_directive,Annual monitoring results | N₂O emissions to be reported under Directive 2003/87/EC [m tonnes],float64
+59,annual_monitoring_results_total_co2eq_emissions_m_tonnes,Annual monitoring results | Total CO₂eq emissions [m tonnes],float64
+60,annual_monitoring_results_co2eq_emissions_from_all_voyages_between_por,Annual monitoring results | CO₂eq emissions from all voyages between ports under a MS jurisdiction [m tonnes],float64
+61,annual_monitoring_results_co2eq_emissions_from_all_voyages_which_depar,Annual monitoring results | CO₂eq emissions from all voyages which departed from ports under a MS jurisdiction [m tonnes],float64
+62,annual_monitoring_results_co2eq_emissions_from_all_voyages_to_ports_un,Annual monitoring results | CO₂eq emissions from all voyages to ports under a MS jurisdiction [m tonnes],float64
+63,annual_monitoring_results_co2eq_emissions_which_occurred_within_ports_,Annual monitoring results | CO₂eq emissions which occurred within ports under a MS jurisdiction at berth [m tonnes],float64
+64,annual_monitoring_results_co2eq_emissions_which_occurred_within_ports__2,Annual monitoring results | CO₂eq emissions which occurred within ports under a MS jurisdiction [m tonnes],float64
+65,annual_monitoring_results_co2eq_emissions_assigned_to_on_laden_m_tonne,Annual monitoring results | CO₂eq emissions assigned to On laden [m tonnes],float64
+66,annual_monitoring_results_co2eq_emissions_assigned_to_passenger_transp,Annual monitoring results | CO₂eq emissions assigned to Passenger transport [m tonnes],float64
+67,annual_monitoring_results_co2eq_emissions_assigned_to_freight_transpor,Annual monitoring results | CO₂eq emissions assigned to Freight transport [m tonnes],float64
+68,annual_monitoring_results_co2eq_emissions_to_be_reported_under_directi,Annual monitoring results | CO₂eq emissions to be reported under Directive 2003/87/EC [m tonnes],float64
+69,annual_monitoring_results_co2eq_emissions_benefitting_from_a_derogatio,"Annual monitoring results | CO₂eq emissions benefitting from a derogation in accordance with Part C, point 1.2, of Annex II to Regulation (EU) 2015/757 (voluntary) [m tonnes]",float64
+70,annual_monitoring_results_distance_through_ice_n_miles,Annual monitoring results | Distance through ice [n miles],float64
+71,annual_monitoring_results_time_spent_at_sea_hours,Annual monitoring results | Time spent at sea [hours],float64
+72,annual_monitoring_results_time_spent_at_sea_through_ice_hours,Annual monitoring results | Time spent at sea through ice [hours],float64
+73,annual_monitoring_results_fuel_consumption_per_distance_kg_n_mile,Annual monitoring results | Fuel consumption per distance [kg / n mile],object
+74,annual_monitoring_results_fuel_consumption_per_distance_on_laden_voyag,Annual monitoring results | Fuel consumption per distance on laden voyages [kg / n mile],object
+75,annual_monitoring_results_fuel_consumption_per_transport_work_mass_g_m,Annual monitoring results | Fuel consumption per transport work (mass) [g / m tonnes · n miles],object
+76,annual_monitoring_results_fuel_consumption_per_transport_work_mass_on_,Annual monitoring results | Fuel consumption per transport work (mass) on laden voyages [g / m tonnes · n miles],float64
+77,annual_monitoring_results_fuel_consumption_per_transport_work_volume_g,Annual monitoring results | Fuel consumption per transport work (volume) [g / m³ · n miles],object
+78,annual_monitoring_results_fuel_consumption_per_transport_work_volume_o,Annual monitoring results | Fuel consumption per transport work (volume) on laden voyages [g / m³ · n miles],float64
+79,annual_monitoring_results_fuel_consumption_per_transport_work_dwt_g_dw,Annual monitoring results | Fuel consumption per transport work (dwt) [g / dwt carried · n miles],object
+80,annual_monitoring_results_fuel_consumption_per_transport_work_dwt_on_l,Annual monitoring results | Fuel consumption per transport work (dwt) on laden voyages [g / dwt carried · n miles],float64
+81,annual_monitoring_results_fuel_consumption_per_transport_work_pax_g_pa,Annual monitoring results | Fuel consumption per transport work (pax) [g / pax · n miles],object
+82,annual_monitoring_results_fuel_consumption_per_transport_work_pax_on_l,Annual monitoring results | Fuel consumption per transport work (pax) on laden voyages [g / pax · n miles],float64
+83,annual_monitoring_results_fuel_consumption_per_transport_work_freight_,Annual monitoring results | Fuel consumption per transport work (freight) [g / m tonnes · n miles],object
+84,annual_monitoring_results_fuel_consumption_per_transport_work_freight__2,Annual monitoring results | Fuel consumption per transport work (freight) on laden voyages [g / m tonnes · n miles],float64
+85,annual_monitoring_results_fuel_consumption_per_time_spent_at_sea_m_ton,Annual monitoring results | Fuel consumption per time spent at sea [m tonnes / hour],float64
+86,annual_monitoring_results_co2_emissions_per_distance_kg_co2_n_mile,Annual monitoring results | CO₂ emissions per distance [kg CO₂ / n mile],object
+87,annual_monitoring_results_co2_emissions_per_distance_on_laden_voyages_,Annual monitoring results | CO₂ emissions per distance on laden voyages [kg CO₂ / n mile],object
+88,annual_monitoring_results_co2_emissions_per_transport_work_mass_g_co2_,Annual monitoring results | CO₂ emissions per transport work (mass) [g CO₂ / m tonnes · n miles],object
+89,annual_monitoring_results_co2_emissions_per_transport_work_mass_on_lad,Annual monitoring results | CO₂ emissions per transport work (mass) on laden voyages [g CO₂ / m tonnes · n miles],object
+90,annual_monitoring_results_co2_emissions_per_transport_work_volume_g_co,Annual monitoring results | CO₂ emissions per transport work (volume) [g CO₂ / m³ · n miles],object
+91,annual_monitoring_results_co2_emissions_per_transport_work_volume_on_l,Annual monitoring results | CO₂ emissions per transport work (volume) on laden voyages [g CO₂ / m³ · n miles],object
+92,annual_monitoring_results_co2_emissions_per_transport_work_dwt_g_co2_d,Annual monitoring results | CO₂ emissions per transport work (dwt) [g CO₂ / dwt carried · n miles],object
+93,annual_monitoring_results_co2_emissions_per_transport_work_dwt_on_lade,Annual monitoring results | CO₂ emissions per transport work (dwt) on laden voyages [g CO₂ / dwt carried · n miles],object
+94,annual_monitoring_results_co2_emissions_per_transport_work_pax_g_co2_p,Annual monitoring results | CO₂ emissions per transport work (pax) [g CO₂ / pax · n miles],object
+95,annual_monitoring_results_co2_emissions_per_transport_work_pax_on_lade,Annual monitoring results | CO₂ emissions per transport work (pax) on laden voyages [g CO₂ / pax · n miles],float64
+96,annual_monitoring_results_co2_emissions_per_transport_work_freight_g_c,Annual monitoring results | CO₂ emissions per transport work (freight) [g CO₂ / m tonnes · n miles],object
+97,annual_monitoring_results_co2_emissions_per_transport_work_freight_on_,Annual monitoring results | CO₂ emissions per transport work (freight) on laden voyages [g CO₂ / m tonnes · n miles],float64
+98,annual_monitoring_results_co2_emissions_per_time_spent_at_sea_m_tonnes,Annual monitoring results | CO₂ emissions per time spent at sea [m tonnes CO₂ / hour],float64
+99,annual_monitoring_results_co2eq_emissions_per_distance_kg_co2eq_n_mile,Annual monitoring results | CO₂eq emissions per distance [kg CO₂eq / n mile],object
+100,annual_monitoring_results_co2eq_emissions_per_distance_on_laden_voyage,Annual monitoring results | CO₂eq emissions per distance on laden voyages [kg CO₂eq / n mile],object
+101,annual_monitoring_results_co2eq_emissions_per_transport_work_mass_g_co,Annual monitoring results | CO₂eq emissions per transport work (mass) [g CO₂eq / m tonnes · n miles],object
+102,annual_monitoring_results_co2eq_emissions_per_transport_work_mass_on_l,Annual monitoring results | CO₂eq emissions per transport work (mass) on laden voyages [g CO₂eq / m tonnes · n miles],object
+103,annual_monitoring_results_co2eq_emissions_per_transport_work_volume_g_,Annual monitoring results | CO₂eq emissions per transport work (volume) [g CO₂eq / m³ · n miles],object
+104,annual_monitoring_results_co2eq_emissions_per_transport_work_volume_on,Annual monitoring results | CO₂eq emissions per transport work (volume) on laden voyages [g CO₂eq / m³ · n miles],object
+105,annual_monitoring_results_co2eq_emissions_per_transport_work_dwt_g_co2,Annual monitoring results | CO₂eq emissions per transport work (dwt) [g CO₂eq / dwt carried · n miles],object
+106,annual_monitoring_results_co2eq_emissions_per_transport_work_dwt_on_la,Annual monitoring results | CO₂eq emissions per transport work (dwt) on laden voyages [g CO₂eq / dwt carried · n miles],object
+107,annual_monitoring_results_co2eq_emissions_per_transport_work_pax_g_co2,Annual monitoring results | CO₂eq emissions per transport work (pax) [g CO₂eq / pax · n miles],object
+108,annual_monitoring_results_co2eq_emissions_per_transport_work_pax_on_la,Annual monitoring results | CO₂eq emissions per transport work (pax) on laden voyages [g CO₂eq / pax · n miles],float64
+109,annual_monitoring_results_co2eq_emissions_per_transport_work_freight_g,Annual monitoring results | CO₂eq emissions per transport work (freight) [g CO₂eq / m tonnes · n miles],object
+110,annual_monitoring_results_co2eq_emissions_per_transport_work_freight_o,Annual monitoring results | CO₂eq emissions per transport work (freight) on laden voyages [g CO₂eq / m tonnes · n miles],float64
+111,annual_monitoring_results_co2eq_emissions_per_time_spent_at_sea_m_tonn,Annual monitoring results | CO₂eq emissions per time spent at sea [m tonnes CO₂eq / m tonnes · n miles],float64
+112,annual_monitoring_results_additional_information_to_facilitate_the_und,Annual monitoring results | Additional information to facilitate the understanding of the reported average operational energy efficiency indicators,object
+113,annual_monitoring_results_average_density_of_the_cargo_transported_m_t,Annual monitoring results | Average density of the cargo transported [m tonnes / m³],float64

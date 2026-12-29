@@ -1,0 +1,18 @@
+jenis_key,jenis_kapal,kelompok
+1,Bulk carrier,Kargo curah
+2,Chemical tanker,Tanker
+3,Combination carrier,Kargo curah
+4,Container ship,Kontainer
+5,Container/ro-ro cargo ship,Kontainer
+6,Gas carrier,Tanker gas
+7,General cargo ship,Kargo umum
+8,LNG carrier,Tanker gas
+9,Oil tanker,Tanker
+10,Other ship types,Lainnya
+11,Other ship types (Offshore),Lainnya
+12,Passenger ship,Penumpang
+13,Passenger ship (Cruise Passenger ship),Penumpang
+14,Refrigerated cargo carrier,Kargo umum
+15,Ro-pax ship,Penumpang
+16,Ro-ro ship,Ro-ro & kendaraan
+17,Vehicle carrier,Ro-ro & kendaraan
