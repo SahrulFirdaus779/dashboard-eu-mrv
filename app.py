@@ -118,7 +118,7 @@ if halaman == "Ikhtisar":
                  labels={"juta_ton": "CO2 (juta ton)", "jenis_kapal": "", "kapal": "Jumlah kapal", "label": "Pangsa CO2"},
                  title="Emisi dan pangsa CO2 per jenis kapal", hover_data={"kapal": ":,", "juta_ton": ":.2f"}, height=520)
     fig.update_traces(textposition="outside", cliponaxis=False)
-    fig.update_xaxes(range=[0, max(g.juta_ton.max() * 1.25, 1e-6)])
+    fig.update_xaxes(range=[0, max(g.juta_ton.max() * 1.6, 1e-6)])
     a, b = baris()
     a.plotly_chart(tampil(fig), width="stretch")
     urut = g.sort_values("co2", ascending=False)
@@ -191,7 +191,7 @@ elif halaman == "Konsentrasi":
                  labels={"juta_ton": "CO2 (juta ton)", "nama": "", "kapal": "Jumlah kapal", "label": "Pangsa CO2"},
                  title="10 perusahaan dengan emisi terbesar")
     fig.update_traces(textposition="outside", cliponaxis=False)
-    fig.update_xaxes(range=[0, max(t10.juta_ton.max() * 1.35, 1e-6)])
+    fig.update_xaxes(range=[0, max(t10.juta_ton.max() * 1.6, 1e-6)])
     a.plotly_chart(tampil(fig), width="stretch")
     n_pt = X.perusahaan.nunique()
     p1 = t10.iloc[0]
